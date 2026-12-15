@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>2027 福岡・豪斯登堡 7天6夜 母女卒業旅行手冊</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --text: #2C2A29;
+      --muted: #6E6A66;
+      --border: #EAE4DC;
+      --primary: #C85A70;
+      --primary-soft: #FDF0F2;
+      --accent: #4B749F;
+      --accent-soft: #EFF5FA;
+      --green: #3E7B5E;
+      --green-soft: #EEF6F1;
+      --amber: #B87324;
+      --amber-soft: #FDF5EB;
+      --shadow: 0 4px 14px rgba(44, 42, 41, 0.06);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: #EFECE6;
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    .app-shell {
+      max-width: 500px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: var(--bg);
+      padding-bottom: 90px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.08);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #D96B82 0%, #B8526B 55%, #5C7FA3 100%);
+      color: #fff;
+      padding: 20px 18px 16px;
+      border-bottom-left-radius: 22px;
+      border-bottom-right-radius: 22px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.22);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+    .hero-meta {
+      font-size: 12.5px;
+      opacity: 0.95;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+    }
+
+    .nav-bar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 12px;
+    }
+    .nav-pills {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .nav-pills::-webkit-scrollbar { display: none; }
+    .nav-pill {
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .nav-pill.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 2px 8px rgba(200, 90, 112, 0.28);
+    }
+
+    .content {
+      padding: 14px 14px 24px;
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeIn 0.18s ease;
+    }
+    .tab-panel.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(234, 228, 220, 0.7);
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 800;
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--text);
+    }
+    .day-header {
+      background: linear-gradient(135deg, #FFF5F7 0%, #F2F6FA 100%);
+      border: 1px solid #EBDCE0;
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+    .day-header .day-num {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 0.8px;
+    }
+    .day-header h2 {
+      margin: 4px 0 6px;
+      font-size: 18px;
+      font-weight: 800;
+    }
+    .day-header .day-stay {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+    .tag-move { background: var(--accent-soft); color: var(--accent); }
+    .tag-food { background: var(--amber-soft); color: var(--amber); }
+    .tag-spot { background: var(--primary-soft); color: var(--primary); }
+    .tag-shop { background: var(--green-soft); color: var(--green); }
+    .tag-tip  { background: #F3F0F8; color: #6B5294; }
+    .tag-main { background: #C85A70; color: #fff; }
+    .tag-alt  { background: #EAE4DC; color: #4A4642; }
+
+    .stop-item {
+      position: relative;
+      padding-left: 16px;
+      border-left: 2px solid #EADFE2;
+      margin-bottom: 16px;
+    }
+    .stop-item:last-child { margin-bottom: 0; }
+    .stop-item::before {
+      content: "";
+      position: absolute;
+      left: -6px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 2px #EADFE2;
+    }
+    .stop-time {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+    .stop-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .stop-desc {
+      font-size: 13.5px;
+      color: #4A4642;
+      margin-bottom: 8px;
+    }
+    .stop-addr {
+      font-size: 12px;
+      color: var(--muted);
+      background: #F8F5F0;
+      padding: 5px 8px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      word-break: break-all;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 6px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.1s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-nav { background: var(--accent); color: #fff; }
+    .btn-copy { background: #F4EFE8; color: var(--text); border-color: #E2DBD0; }
+    .btn-taxi { background: #FFF3D6; color: #8A5300; border-color: #F2D89B; }
+    .btn-call { background: var(--green-soft); color: var(--green); border-color: #C9E3D5; }
+
+    .overview-day {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: #FAF7F2;
+      border: 1px solid var(--border);
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+    .overview-day:active { background: #F1EBE2; }
+    .overview-day-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .day-badge {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 8px;
+      min-width: 44px;
+      text-align: center;
+    }
+    .overview-title { font-weight: 700; font-size: 14px; }
+    .overview-sub { font-size: 12px; color: var(--muted); }
+
+    .alert-box {
+      background: #FFF9EC;
+      border: 1px solid #F3DCAA;
+      border-left: 4px solid #D9822B;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+    .alert-box strong { color: #9A5208; }
+
+    .tip-box {
+      background: #F2F6FA;
+      border: 1px solid #D3E0EE;
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    /* 美食頁籤專用 */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .filter-chip {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .filter-chip.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .food-card {
+      background: #FAF7F2;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 12px 13px;
+      margin-bottom: 10px;
+    }
+    .food-card:last-child { margin-bottom: 0; }
+    .food-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+    .food-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .dist-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 6px 0 8px;
+    }
+    .dist-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 7px;
+      background: #fff;
+      border: 1px solid #DFD8CE;
+      color: #3E3A36;
+    }
+    .dist-badge.near {
+      background: #EEF6F1;
+      border-color: #BFE0CD;
+      color: #2A6347;
+    }
+    .food-note {
+      font-size: 13px;
+      color: #4A4642;
+      margin-bottom: 8px;
+    }
+
+    .hotel-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 10px 0;
+      font-size: 13px;
+    }
+    .meta-box {
+      background: #FAF7F2;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .meta-label { font-size: 11px; color: var(--muted); display: block; }
+    .meta-val { font-weight: 800; color: var(--text); }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border);
+      cursor: pointer;
+    }
+    .check-item:last-child { border-bottom: none; }
+    .check-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+    }
+    .check-item.checked span { text-decoration: line-through; color: var(--muted); }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+      align-items: center;
+    }
+    .calc-input {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #FAF7F2;
+      text-align: center;
+    }
+    .quick-jpy { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .quick-chip {
+      background: #F4EFE8;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .phrase-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      background: #FAF7F2;
+      border-radius: 12px;
+      margin-bottom: 8px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+    }
+    .phrase-zh { font-weight: 700; font-size: 14px; }
+    .phrase-jp { font-size: 12.5px; color: var(--accent); margin-top: 2px; }
+
+    .bottom-dock {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 500px;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
+      z-index: 60;
+    }
+    .dock-btn {
+      background: none;
+      border: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      padding: 4px 8px;
+    }
+    .dock-btn.active { color: var(--primary); }
+    .dock-icon { font-size: 18px; }
+
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(25, 23, 22, 0.78);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: #fff;
+      width: 100%;
+      max-width: 440px;
+      border-radius: 22px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.3);
+    }
+    .modal-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .modal-jp-main {
+      font-size: 25px;
+      font-weight: 900;
+      line-height: 1.35;
+      color: #111;
+      margin-bottom: 12px;
+      word-break: break-word;
+    }
+    .modal-sub {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+    .modal-close {
+      width: 100%;
+      padding: 12px;
+      border-radius: 12px;
+      border: none;
+      background: var(--text);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 80px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: rgba(44, 42, 41, 0.92);
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 120;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-badge">🌸 2027 母女卒業旅行・手機隨身手冊</div>
+      <h1>福岡・豪斯登堡 7天6夜慢活之旅</h1>
+      <div class="hero-meta">
+        <span>📅 2027/06/20 (日) – 06/26 (六)</span>
+        <span>✈️ 華航 CI110 去 / CI129 回</span>
+      </div>
+    </header>
+
+    <div class="nav-bar-wrap">
+      <div class="nav-pills" id="navPills">
+        <button class="nav-pill active" data-tab="overview">總覽</button>
+        <button class="nav-pill" data-tab="food">🍽️ 美食</button>
+        <button class="nav-pill" data-tab="day1">D1 6/20</button>
+        <button class="nav-pill" data-tab="day2">D2 6/21</button>
+        <button class="nav-pill" data-tab="day3">D3 6/22</button>
+        <button class="nav-pill" data-tab="day4">D4 6/23</button>
+        <button class="nav-pill" data-tab="day5">D5 6/24</button>
+        <button class="nav-pill" data-tab="day6">D6 6/25</button>
+        <button class="nav-pill" data-tab="day7">D7 6/26</button>
+        <button class="nav-pill" data-tab="hotels">🏨 住宿</button>
+        <button class="nav-pill" data-tab="tools">🧰 實用</button>
+      </div>
+    </div>
+
+    <main class="content">
+      <!-- ================= 總覽 ================= -->
+      <section class="tab-panel active" id="tab-overview">
+        <div class="alert-box">
+          <strong>✈️ 航班與關鍵提醒：</strong><br />
+          • <strong>去程 6/20 (日) 華航 CI 110</strong>：06:50 桃園起飛 ➔ 09:55 抵福岡（04:40 抵桃機）<br />
+          • <strong>回程 6/26 (六) 華航 CI 129</strong>：19:10 福岡起飛 ➔ 20:35 抵桃園（16:40 飯店叫計程車）<br />
+          • <strong>2027/05/18～05/20</strong> 準時上 JR 九州官網搶【由布院之森 1號/4號】＆【特急豪斯登堡號】指定席！<br />
+          • 隨身準備至少 <strong>¥2,300 現金</strong> 繳交三間飯店住宿稅／入湯稅。
+        </div>
+
+        <div class="card">
+          <div class="card-title">🗓️ 7天行程快速跳轉（點擊看詳細）</div>
+          <div class="overview-day" onclick="switchTab('day1')">
+            <div class="overview-day-left">
+              <span class="day-badge">Day 1</span>
+              <div>
+                <div class="overview-title">6/20 (日) 抵達博多・Champion 燒肉・無限餃子</div>
+                <div class="overview-sub">CI110 09:55抵・AMU逛街・宿：博多東急 REI</div>
+              </div>
+            </div>
+            <span>›</span>
+          </div>
+          <div class="overview-day" onclick="switchTab('day2')">
+            <div class="overview-day-left">
+              <span class="day-badge">Day 2</span>
+              <div>
+                <div class="overview-title">6/21 (一) 由布院之森・湯布院・利久牛舌</div>
+                <div class="overview-sub">09:17 去 / 17:11 回・田舍庵・宿：博多東急 REI</div>
+              </div>
+            </div>
+            <span>›</span>
+          </div>
+          <div class="overview-day" onclick="switchTab('day3')">
+            <div class="overview-day-left">
+              <span class="day-badge">Day 3</span>
+              <div>
+                <div class="overview-title">6/22 (二) 浪漫北九州：門司港・極味屋漢堡排</div>
+                <div class="overview-sub">09:20 Sonic 11號・燒咖哩・宿：博多東急 REI</div>
+              </div>
+            </div>
+            <span>›</span>
+          </div>
+          <div class="overview-day" onclick="switchTab('day4')">
+            <div class="overview-day-left">
+              <span class="day-badge">Day 4</span>
+              <div>
+                <div class="overview-title">6/23 (三) 豪斯登堡一日卷・燈光秀煙火</div>
+                <div class="overview-sub">09:32 特急・琴乃湯・宿：大倉 JR 豪斯登堡</div>
+              </div>
+            </div>
+            <span>›</span>
+          </div>
+          <div class="overview-day" onclick="switchTab('day5')">
+            <div class="overview-day-left">
+              <span class="day-badge">Day 5</span>
+              <div>
+                <div class="overview-title">6/24 (四) 大倉 Buffet ➔ 返回博多運河城</div>
+                <div class="overview-sub">水舞秀 19:00・宿：西鐵 CROOM 博多祇園</div>
+              </div>
+            </div>
+            <span>›</span>
+          </div>
+          <div class="overview-day" onclick="switchTab('day6')">
+            <div class="overview-day-left">
+              <span class="day-badge">Day 6</span>
+              <div>
+                <div class="overview-title">6/25 (五) 太宰府祈福 ➔ 運河城・華味鳥</div>
+                <div class="overview-sub">暖暮/一蘭・繡球花手水・宿：西鐵 CROOM</div>
+              </div>
+            </div>
+            <span>›</span>
+          </div>
+          <div class="overview-day" onclick="switchTab('day7')">
+            <div class="overview-day-left">
+              <span class="day-badge">Day 7</span>
+              <div>
+                <div class="overview-title">6/26 (六) 櫛田神社・とりまぶし ➔ 回家</div>
+                <div class="overview-sub">16:40 計程車去機場・CI129 19:10 起飛</div>
+              </div>
+            </div>
+            <span>›</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">🚕 常用計程車日文大字卡（點開給司機看）</div>
+          <div class="btn-row">
+            <button class="btn btn-taxi" onclick="openTaxiModal('博多東急REIホテル', '福岡県福岡市博多区博多駅前1-2-23', '福岡機場 ➔ 博多東急 REI 飯店')">🚕 往 博多東急 REI</button>
+            <button class="btn btn-taxi" onclick="openTaxiModal('西鉄ホテルクルーム博多祇園 櫛田神社前', '福岡県福岡市博多区祇園町6-30', 'JR博多站 ➔ 西鐵 CROOM 博多祇園')">🚕 往 西鐵 CROOM 祇園</button>
+            <button class="btn btn-taxi" onclick="openTaxiModal('福岡空港 国際線ターミナル', '福岡県福岡市博多区青木739', '回程前往 福岡機場國際線航廈')">🚕 往 福岡機場國際線</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 🍽️ 美食餐廳備選頁籤 ================= -->
+      <section class="tab-panel" id="tab-food">
+        <div class="tip-box">
+          <strong>📍 雙飯店中心距離參考：</strong><br />
+          • <strong>博多車站區</strong>（住 <strong>博多東急 REI</strong>：距 JR 博多站步行 2–3 分）<br />
+          • <strong>運河城・祇園區</strong>（住 <strong>西鐵 CROOM 祇園</strong>：過馬路即運河城，距 JR 博多站步行約 10–12 分 / 計程車 5 分）
+        </div>
+
+        <div class="filter-row">
+          <button class="filter-chip active" onclick="filterFood('all', this)">全部餐廳</button>
+          <button class="filter-chip" onclick="filterFood('hakata', this)">🚉 博多車站區</button>
+          <button class="filter-chip" onclick="filterFood('canal', this)">🏮 運河城・祇園區</button>
+          <button class="filter-chip" onclick="filterFood('spot', this)">🌸 景點區美食</button>
+        </div>
+
+        <!-- 🚉 博多車站區 -->
+        <div class="card food-group" data-zone="hakata">
+          <div class="card-title">🚉 博多車站區（主排 ＋ 備選）</div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D1 主排午餐</span> Champion 燒肉 (Kooten 10F)</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 1分（站內 10F）</span>
+              <span class="dist-badge">🚶 博多運河城 約 12分</span>
+            </div>
+            <div class="food-note">JR 博多城 10F 午間定食 CP 值高，從東急 REI 走過來只要 3–4 分鐘。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=焼肉チャンピオン+JR博多シティ">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D1 主排晚餐</span> 博多鉄なべ 無限餃子</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 約 3–4分</span>
+              <span class="dist-badge">🚶 博多運河城 約 10分</span>
+            </div>
+            <div class="food-note">博多站旁（地下街/デイトス等分店），香脆鐵鍋一口餃子，配飲料超讚。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=博多鉄なべ+無限餃子+博多">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D2 主排 / D5 備選</span> 利久牛舌 (博多デイトス / 站內)</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 1分（站內）</span>
+              <span class="dist-badge">🚶 博多運河城 約 12分</span>
+            </div>
+            <div class="food-note">厚切炭烤牛舌，搭由布院之森回來直接站內吃最省力。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=牛たん炭焼+利久+博多駅">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D3 主排晚餐</span> 極味屋 鐵板漢堡排（博多店 / 地下街店）</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 2–3分</span>
+              <span class="dist-badge">🚶 博多運河城 約 11分</span>
+            </div>
+            <div class="food-note">超人氣自己煎和牛漢堡排！若博多店排太長，可改看「博多車站地下街店」人潮。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=極味や+博多店">📍 極味屋 博多店</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=極味や+博多駅地下街店">📍 博多地下街店</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-alt">D1 備選</span> Kashiwaya Genjiro（親子丼 / 水炊鍋）</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 1分（站內 9F）</span>
+              <span class="dist-badge">🚶 博多運河城 約 12分</span>
+            </div>
+            <div class="food-note">位於 JR 博多城 9F Kooten，滑嫩親子丼與博多水炊鍋，環境舒適好坐。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=かしわ屋源次郎+JR博多シティ">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-alt">D1 備選</span> Grill Ohmiya (グリル大宮) JR Hakata 漢堡排</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 1分（站內 9F）</span>
+              <span class="dist-badge">🚶 博多運河城 約 12分</span>
+            </div>
+            <div class="food-note">東京名店洋食漢堡排，JR 博多城 9F，不想排極味屋的好選擇。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=グリル大宮+JR博多シティ">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-alt">D1 備選</span> Kagoshima Kurokatsutei 鹿兒島黑豚炸豬排</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 2分（KITTE 博多 9F）</span>
+              <span class="dist-badge">🚶 博多運河城 約 12分</span>
+            </div>
+            <div class="food-note">黑かつ亭 KITTE 博多店，熟成鹿兒島黑豚炸豬排超多汁。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=黒かつ亭+KITTE博多店">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-alt">D1 / D3 備選</span> 努努雞（博多車站 MING 1F）</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 1分（マイング 1F）</span>
+              <span class="dist-badge">🚶 博多運河城 約 12分</span>
+            </div>
+            <div class="food-note">冰冰吃的甜辣脆皮炸雞，買回東急 REI 當宵夜超方便！</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=努努鶏+マイング博多">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-alt">D3 備選</span> 彌生軒 (Yayoiken) 壽喜燒定食</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 約 3–4分</span>
+              <span class="dist-badge">🚶 博多運河城 約 10分</span>
+            </div>
+            <div class="food-note">平價快速、不用久排，白飯可續，累的時候吃最安心。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=やよい軒+博多駅前">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-alt">D5 備選</span> 電光石火 廣島燒 / 和幸豬排 / 博多一雙</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 JR 博多站 2–5分</span>
+              <span class="dist-badge">🚶 博多運河城 約 12分</span>
+            </div>
+            <div class="food-note">電光石火位於 KITTE 博多 B1/飲食街附近、和幸豬排在博多站內。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=電光石火+博多">📍 電光石火</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=とんかつ和幸+博多">📍 和幸豬排</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 🏮 運河城・祇園區 -->
+        <div class="card food-group" data-zone="canal">
+          <div class="card-title">🏮 運河城・祇園區（住西鐵 CROOM 超近）</div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D5 主排</span> 博多運河城美食（KUOHKA 美食街 / 5F 拉麵競技場）</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 博多運河城 0分（過馬路即達）</span>
+              <span class="dist-badge">🚶 JR 博多站 約 10–12分</span>
+            </div>
+            <div class="food-note">就在西鐵 CROOM 過馬路對面！5F 拉麵競技場一次集結多間名店，KUOHKA 美食街選擇也多。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=キャナルシティ博多+ラーメンスタジアム">📍 導航拉麵競技場</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D6 主排 17:30</span> 華味鳥 祇園店（博多水炊雞肉鍋）</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 博多運河城 約 4–5分</span>
+              <span class="dist-badge">🚶 JR 博多站 約 8–10分</span>
+            </div>
+            <div class="food-note">膠原蛋白滿滿的博多招牌水炊鍋！離西鐵 CROOM 超近，吃完散步回飯店泡湯剛剛好。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=博多華味鳥+祇園店">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D7 主排午餐</span> とりまぶし (Torimabushi) 雞肉三吃</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 博多運河城 約 6–7分</span>
+              <span class="dist-badge">🚶 JR 博多站 約 15分</span>
+            </div>
+            <div class="food-note">位於中洲川端（川端通商店街附近），水炊雞肉三吃＋雞肉御膳，逛完櫛田神社來吃超順路！</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=博多水炊きと鶏料理+とりまぶし+中洲">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D7 下午放空</span> SORA COFFEE</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 博多運河城 約 4–6分</span>
+              <span class="dist-badge">🚶 JR 博多站 約 12分</span>
+            </div>
+            <div class="food-note">上機前悠閒喝咖啡休息，16:40 回飯店搭計程車去機場。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=SORA+COFFEE+博多">📍 Google Maps 導航</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-alt">D6 備選</span> 一蘭拉麵（運河城店 / 中洲總本店）</div>
+            </div>
+            <div class="dist-row">
+              <span class="dist-badge near">🚶 博多運河城 0–5分</span>
+              <span class="dist-badge">🚶 JR 博多站 約 12–15分</span>
+            </div>
+            <div class="food-note">運河城 B1 就有方盒碗一蘭，或散步 5 分鐘到中洲總本店（24 小時營業）。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=一蘭+キャナルシティ博多店">📍 運河城店</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=一蘭+本社総本店">📍 中洲總本店</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 🌸 景點區美食 -->
+        <div class="card food-group" data-zone="spot">
+          <div class="card-title">🌸 郊區／景點區美食（主排 ＋ 備選）</div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D2 由布院</span> 田舍庵烏龍麵 ＆ 金賞可樂餅 ＆ B-speak</div>
+            </div>
+            <div class="food-note">去程車上先買「B-Speak 瑞士捲＋由布院之森圓盒便當」；到由布院吃田舍庵烏龍麵、湯之坪街道金賞可樂餅。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=田舎庵+湯布院">📍 導航田舍庵</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=ゆふいん金賞コロッケ">📍 金賞可樂餅</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D3 門司港</span> 燒咖哩 3 選（看排隊狀況決定）</div>
+            </div>
+            <div class="food-note">伽哩本舗 / BEAR FRUITS / Princess Phi Phi（都在門司港站步行 2–5 分內）。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=伽哩本舗+門司港レトロ店">📍 伽哩本舗</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=BEAR+FRUITS+門司港">📍 BEAR FRUITS</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=プリンセスピピ+門司港">📍 Princess Phi Phi</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D4 豪斯登堡</span> 高塔區餐廳 / 佐世保檸檬牛排 / 荷蘭起司料理</div>
+            </div>
+            <div class="food-note">高塔城內餐廳選擇多（如悟空強棒麵），備選可吃「佐世保檸檬牛排」或「荷蘭起司料理」。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=ハウステンボス+タワーシティ">📍 導航高塔城區</a>
+            </div>
+          </div>
+
+          <div class="food-card">
+            <div class="food-head">
+              <div class="food-title"><span class="tag tag-main">D6 太宰府</span> 暖暮拉麵 / 一蘭合格拉麵 / 現烤梅枝餅</div>
+            </div>
+            <div class="food-note">太宰府站旁就是一蘭五角形合格拉麵，表參道有暖暮拉麵與現烤梅枝餅。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=暖暮+太宰府駅前店">📍 暖暮拉麵</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=一蘭+太宰府参道店">📍 一蘭合格拉麵</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DAY 1 ================= -->
+      <section class="tab-panel" id="tab-day1">
+        <div class="day-header">
+          <div class="day-num">Day 1 ・ 2027/06/20 (週日)</div>
+          <h2>抵達博多 ➔ Champion 燒肉 ➔ AMU 逛街 ➔ 無限餃子</h2>
+          <div class="day-stay">🏨 住宿：博多東急 REI 飯店（連住3晚）</div>
+        </div>
+
+        <div class="card">
+          <div class="stop-item">
+            <div class="stop-time">04:40 抵桃機（03:50 出發）｜ 華航 CI 110：06:50 起飛 ➔ 09:55 抵福岡</div>
+            <div class="stop-name"><span class="tag tag-move">交通</span> 福岡機場 ➔ 計程車（約 15 分鐘）➔ 飯店寄放行李</div>
+            <div class="stop-desc">
+              出機場直接排隊搭計程車到「博多東急 REI 飯店」，<strong>車資約 ¥1,500～¥2,000</strong>，免去拖行李擠地鐵的狼狽！先寄放行李，下午 3 點辦理 Check-in。
+            </div>
+            <div class="stop-addr">福岡県福岡市博多区博多駅前1-2-23</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Hakata+Tokyu+REI+Hotel+Fukuoka">📍 導航飯店</a>
+              <button class="btn btn-taxi" onclick="openTaxiModal('博多東急REIホテル までお願いします', '福岡県福岡市博多区博多駅前1-2-23', '給計程車司機看：博多東急 REI 飯店')">🚕 給司機看</button>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">午餐（JR 博多 CITY）</div>
+            <div class="stop-name"><span class="tag tag-food">主排午餐</span> Champion 燒肉 10F 午間定食</div>
+            <div class="stop-desc">
+              JR 博多城 10F Kooten 美食街！<br />
+              🔄 <strong>備選</strong>：Kashiwaya Genjiro 親子丼/水炊鍋、Grill Ohmiya 漢堡排、Kagoshima Kurokatsutei 炸豬排、努努雞 (MING 1F)。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=焼肉チャンピオン+JR博多シティ">📍 導航 Champion 燒肉</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">下午逛街 ＆ 15:00 入住</div>
+            <div class="stop-name"><span class="tag tag-shop">逛街</span> AMU PLAZA 6F 無印良品 ＆ AMU EST 1F UNIQLO／靴下屋</div>
+            <div class="stop-desc">
+              15:00 回飯店進房休息（現場付住宿稅 ¥1,200）。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=AMU+PLAZA+博多">📍 導航 AMU PLAZA</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">晚餐</div>
+            <div class="stop-name"><span class="tag tag-food">主排晚餐</span> 博多鉄なべ 無限餃子</div>
+            <div class="stop-desc">香酥脆的鐵鍋煎餃，就在博多車站周邊，吃完輕鬆散步回飯店休息。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=博多鉄なべ+無限餃子+博多">📍 導航無限餃子</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DAY 2 ================= -->
+      <section class="tab-panel" id="tab-day2">
+        <div class="day-header">
+          <div class="day-num">Day 2 ・ 2027/06/21 (週一)</div>
+          <h2>由布院之森 ➔ 湯布院慢活散步 ➔ 利久牛舌</h2>
+          <div class="day-stay">🏨 住宿：博多東急 REI 飯店（第2晚）</div>
+        </div>
+
+        <div class="card">
+          <div class="stop-item">
+            <div class="stop-time">早餐</div>
+            <div class="stop-name"><span class="tag tag-food">早餐</span> TRANDOR 麵包（博多站內）</div>
+            <div class="stop-desc">推薦招牌半熟蛋咖哩麵包，買上火車當點心也很棒。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=トランドール+博多駅">📍 導航 TRANDOR</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">09:17 博多發 ➔ 11:31 抵由布院（**5/18 左右準備預訂**）</div>
+            <div class="stop-name"><span class="tag tag-move">觀光列車</span> 由布院之森 1 號</div>
+            <div class="stop-desc">
+              💡 <strong>【關鍵不迷路】</strong>大廳看電視看板找「由布院の森 1 號」，對應月台（通常在 5 號月台）走上去即可。<br />
+              🍱 <strong>【車上必買限定美食】</strong>B-Speak 瑞士捲、由布院之森圓盒便當！
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=由布院駅">📍 導航由布院站</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">午餐 ＆ 下午散步</div>
+            <div class="stop-name"><span class="tag tag-food">午餐＋景點</span> 田舍庵烏龍麵 ➔ 金鱗湖・湯之坪街道・花卉村</div>
+            <div class="stop-desc">
+              午餐吃田舍庵烏龍麵，午後一路逛湯之坪街道（必吃<strong>金賞可樂餅</strong>）、湯布院花卉村（YUFUIN FLORAL VILLAGE）、金鱗湖。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=田舎庵+湯布院">📍 田舍庵</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=金鱗湖">📍 金鱗湖</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">傍晚回程 ➔ 晚餐</div>
+            <div class="stop-name"><span class="tag tag-food">晚餐</span> 17:11【由布院之森 4 號】返博多 ➔ 利久牛舌</div>
+            <div class="stop-desc">
+              優雅返回博多，直接吃博多站內「利久牛舌」，再步行回東急 REI 飯店（續住不搬行李超輕鬆）。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=牛たん炭焼+利久+博多駅">📍 導航利久牛舌</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DAY 3 ================= -->
+      <section class="tab-panel" id="tab-day3">
+        <div class="day-header">
+          <div class="day-num">Day 3 ・ 2027/06/22 (週二)</div>
+          <h2>浪漫北九州：門司港懷舊 ➔ 極味屋漢堡排</h2>
+          <div class="day-stay">🏨 住宿：博多東急 REI 飯店（第3晚）</div>
+        </div>
+
+        <div class="card">
+          <div class="stop-item">
+            <div class="stop-time">早餐</div>
+            <div class="stop-name"><span class="tag tag-food">早餐</span> 客美多咖啡 (Komeda's Coffee)</div>
+            <div class="stop-desc">點咖啡送厚片吐司，悠閒吃飽準備出發。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=コメダ珈琲店+博多駅前">📍 導航客美多</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">09:20 博多站發 ➔ 約 50–55 分鐘抵門司港</div>
+            <div class="stop-name"><span class="tag tag-move">特急音速號</span> Sonic 11 號 ➔ 小倉站轉普通車(5分) ➔ 門司港</div>
+            <div class="stop-desc">
+              💡 <strong>【小亮點】</strong>音速號外觀是帥氣藍/白色，車廂椅背有可愛米老鼠耳朵造型，女兒一定喜歡！<br />
+              🧥 門司港風大，六月中旬海邊微涼，記得幫女兒帶件薄外套。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=門司港駅">📍 導航門司港站</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">午餐（當天看排隊狀況決定）</div>
+            <div class="stop-name"><span class="tag tag-food">主排午餐</span> 門司港燒咖哩（伽哩本舖 / BEAR FRUITS / Princess Phi Phi）</div>
+            <div class="stop-desc">三家都在車站附近，看哪家排隊人少就吃哪家！</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=伽哩本舗+門司港レトロ店">📍 伽哩本舗</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=BEAR+FRUITS+門司港">📍 BEAR FRUITS</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=プリンセスピピ+門司港">📍 Princess Phi Phi</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">下午漫步 ➔ 回程 JR 鹿兒島本線（約 80–90 分鐘）</div>
+            <div class="stop-name"><span class="tag tag-spot">景點</span> 門司港車站・港邊散步・復古建築・關門海峽</div>
+            <div class="stop-desc">看心情決定要不要上展望室，傍晚搭鹿兒島本線悠閒回博多。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=門司港レトロ展望室">📍 導航展望室</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">晚餐</div>
+            <div class="stop-name"><span class="tag tag-food">主排晚餐</span> 極味屋鐵板漢堡排</div>
+            <div class="stop-desc">
+              🔄 <strong>備選</strong>：極味屋博多車站地下街店、彌生軒壽喜燒定食、努努雞 (MING 1F)。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=極味や+博多店">📍 導航極味屋</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DAY 4 ================= -->
+      <section class="tab-panel" id="tab-day4">
+        <div class="day-header">
+          <div class="day-num">Day 4 ・ 2027/06/23 (週三)</div>
+          <h2>豪斯登堡一日卷 ➔ 城堡燈光秀＆煙火 ➔ 琴乃湯</h2>
+          <div class="day-stay">🏨 住宿：大倉 JR 豪斯登堡飯店（含早餐券）</div>
+        </div>
+
+        <div class="card">
+          <div class="stop-item">
+            <div class="stop-time">早餐 ＆ 08:30–09:10 退房步行至博多站</div>
+            <div class="stop-name"><span class="tag tag-move">JR 特急</span> 09:32 博多站 ➔ JR 特急豪斯登堡號</div>
+            <div class="stop-desc">早餐吃半熟蛋咖哩麵包，搭 09:32 特急前往豪斯登堡！</div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">11:30–12:00 寄放行李</div>
+            <div class="stop-name"><span class="tag tag-tip">寄放行李</span> 先進大倉飯店辦理 Check-in 寄放兩咖行李</div>
+            <div class="stop-desc">
+              兩手空空準備入園！（現場付入湯稅 ¥300）
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=ホテルオークラJRハウステンボス">📍 導航大倉飯店</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">午餐 ＆ 園區暢遊</div>
+            <div class="stop-name"><span class="tag tag-spot">豪斯登堡</span> 高塔區餐廳 ➔ VR體驗・巧克力城堡・燈光投影秀與煙火</div>
+            <div class="stop-desc">
+              🔄 <strong>美食備選</strong>：佐世保檸檬牛排、荷蘭起司料理。<br />
+              ♨️ <strong>溫泉琴乃湯</strong>：下午 15:00 ～ 午夜 24:00（隔天早上 06:00 ～ 09:30）。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=ハウステンボス">📍 導航豪斯登堡</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DAY 5 ================= -->
+      <section class="tab-panel" id="tab-day5">
+        <div class="day-header">
+          <div class="day-num">Day 5 ・ 2027/06/24 (週四)</div>
+          <h2>大倉 Buffet ➔ 返回博多入住西鐵 CROOM ➔ 運河城水舞</h2>
+          <div class="day-stay">🏨 住宿：西鐵飯店 CROOM 博多祇園（連住2晚）</div>
+        </div>
+
+        <div class="card">
+          <div class="stop-item">
+            <div class="stop-time">06:00–09:30 早湯 ➔ 11:00 前退房 ➔ 11:30–14:30 午餐 Buffet</div>
+            <div class="stop-name"><span class="tag tag-food">大倉 Buffet</span> 晨湯＋便利商店輕食 ➔ 豪華午餐自助餐</div>
+            <div class="stop-desc">
+              大倉早餐自助餐 06:30–09:30、午餐自助餐 11:30–14:30（可用早餐券兌換）。
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">JR 特急豪斯登堡號：(1) 13:45 發 (15:35 到) ／ (2) 14:45 發 (16:33 到)</div>
+            <div class="stop-name"><span class="tag tag-move">計程車</span> 16:00–17:00 博多站搭計程車 ➔ 西鐵 CROOM 博多祇園</div>
+            <div class="stop-desc">
+              車程約 5 分鐘，車資約 ¥800～¥1,000（約台幣 150 元），現場付住宿稅 ¥800。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=西鉄ホテルクルーム博多祇園櫛田神社前">📍 導航西鐵 CROOM</a>
+              <button class="btn btn-taxi" onclick="openTaxiModal('西鉄ホテルクルーム博多祇園 櫛田神社前', '福岡県福岡市博多区祇園町6-30', '給計程車司機看：西鐵 CROOM 博多祇園')">🚕 給司機看</button>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">傍晚 ＆ 19:00 水舞秀</div>
+            <div class="stop-name"><span class="tag tag-shop">逛街美食</span> 博多運河城逛街 ＋ 水舞秀 19:00 ＋ 運河城美食</div>
+            <div class="stop-desc">
+              🔄 <strong>美食備選</strong>：5F 拉麵競技場、KUOHKA 美食街、利久牛舌、和幸豬排、電光石火廣島燒。<br />
+              🍵 <strong>伴手禮備忘</strong>：AMU PLAZA B1【LUPICIA 白桃烏龍與無咖啡因焙茶】。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=キャナルシティ博多">📍 導航博多運河城</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DAY 6 ================= -->
+      <section class="tab-panel" id="tab-day6">
+        <div class="day-header">
+          <div class="day-num">Day 6 ・ 2027/06/25 (週五)</div>
+          <h2>太宰府天滿宮祈福 ➔ 運河城採購 ➔ 華味鳥水炊鍋</h2>
+          <div class="day-stay">🏨 住宿：西鐵飯店 CROOM 博多祇園（第2晚）</div>
+        </div>
+
+        <div class="card">
+          <div class="stop-item">
+            <div class="stop-time">早餐</div>
+            <div class="stop-name"><span class="tag tag-food">早餐</span> TULLY'S COFFEE ／ 上島珈琲店</div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">上午交通（超順路！）</div>
+            <div class="stop-name"><span class="tag tag-move">地鐵＋西鐵</span> 櫛田神社前站 ➔ 天神南站(3分) ➔ 西鐵天神轉車 ➔ 太宰府站</div>
+            <div class="stop-desc">
+              太宰府天滿宮參道漫步、吃現烤梅枝餅、欣賞<strong>心字池畔繡球花</strong>、拍<strong>唯美花手水</strong>！<br />
+              🍜 <strong>午餐</strong>：暖暮拉麵、一蘭合格拉麵。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=太宰府天満宮">📍 導航太宰府天滿宮</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=暖暮+太宰府駅前店">📍 暖暮拉麵</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=一蘭+太宰府参道店">📍 一蘭合格拉麵</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">下午逛街 ➔ 17:30 晚餐</div>
+            <div class="stop-name"><span class="tag tag-shop">逛街＆晚餐</span> 運河城（無印良品 / 3COINS+plus）➔ 華味鳥祇園 (17:30)</div>
+            <div class="stop-desc">
+              晚上享用地道博多水炊鍋「華味鳥祇園」！備選可吃一蘭拉麵。
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=博多華味鳥+祇園店">📍 導航華味鳥祇園</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DAY 7 ================= -->
+      <section class="tab-panel" id="tab-day7">
+        <div class="day-header">
+          <div class="day-num">Day 7 ・ 2027/06/26 (週六)</div>
+          <h2>櫛田神社・川端通 ➔ とりまぶし ➔ 優雅返台</h2>
+          <div class="day-stay">✈️ 華航 CI 129：19:10 福岡起飛 ➔ 20:35 抵桃園</div>
+        </div>
+
+        <div class="card">
+          <div class="stop-item">
+            <div class="stop-time">上午（11:00 前退房寄放行李）</div>
+            <div class="stop-name"><span class="tag tag-spot">散步</span> 櫛田神社 ＆ 川端通商店街</div>
+            <div class="stop-desc">退房後把行李寄放西鐵 CROOM 櫃台，輕鬆在神社與商店街散步拍照。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=櫛田神社+福岡">📍 導航櫛田神社</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=川端通商店街">📍 導航川端通商店街</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">午餐 ＆ 下午放空</div>
+            <div class="stop-name"><span class="tag tag-food">午餐＋咖啡</span> 水炊 雞肉料理 とりまぶし (Torimabushi) ➔ SORA COFFEE</div>
+            <div class="stop-desc">推薦點「とりまぶし水炊き御膳（雞肉三吃）」，下午在 SORA COFFEE 放空休息。</div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=博多水炊きと鶏料理+とりまぶし+中洲">📍 導航 とりまぶし</a>
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=SORA+COFFEE+博多">📍 SORA COFFEE</a>
+            </div>
+          </div>
+
+          <div class="stop-item">
+            <div class="stop-time">16:40 請飯店代叫車 ➔ 19:10 起飛</div>
+            <div class="stop-name"><span class="tag tag-move">計程車直達</span> 西鐵 CROOM ➔ 福岡機場國際線（15分鐘）</div>
+            <div class="stop-desc">
+              🎁 <strong>機場名產推薦</strong>：博多通りもん（通饅頭）、福太郎明太子仙貝 (Menbei)、如水庵筑紫餅、努努雞。<br />
+              ✈️ 華航 CI 129：19:10 起飛 ➔ 20:35 抵達甜蜜的家！
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=福岡空港+国際線ターミナル">📍 導航福岡機場國際線</a>
+              <button class="btn btn-taxi" onclick="openTaxiModal('福岡空港 国際線ターミナル までお願いします', '福岡県福岡市博多区青木739', '給計程車司機看：福岡機場國際線航廈')">🚕 給司機看</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 住宿總覽 ================= -->
+      <section class="tab-panel" id="tab-hotels">
+        <div class="alert-box">
+          <strong>💰 現場需付稅金總計：¥2,300（請備妥日幣現金）</strong><br />
+          博多東急 REI ¥1,200 ＋ 大倉豪斯登堡 ¥300 ＋ 西鐵 CROOM ¥800
+        </div>
+
+        <div class="card">
+          <div class="card-title">1️⃣ 博多東急 REI 飯店（Day 1–3，3晚）</div>
+          <div style="font-size:12.5px; color:var(--muted); margin-bottom:6px;">博多東急REIホテル / Hakata Tokyu REI Hotel</div>
+          <div class="hotel-meta">
+            <div class="meta-box"><span class="meta-label">入住 / 退房</span><span class="meta-val">6/20 15:00 / 6/23 10:00前</span></div>
+            <div class="meta-box"><span class="meta-label">房費 / 現場稅</span><span class="meta-val">¥49,218 / 稅 ¥1,200</span></div>
+          </div>
+          <div class="stop-desc">
+            • <strong>超實用出口備註</strong>：博多地鐵站「<strong>西6出口</strong>」直走轉右 2 分鐘就到（但西6扶手電梯只有下沒有上）；要有上行扶手電梯請走「<strong>西1出口</strong>」！從博多車站走二樓天橋有電梯。<br />
+            • <strong>館內外機能</strong>：飯店 <strong>6 樓、9 樓有洗衣機</strong>；附近有全家與 7-11 超商。
+          </div>
+          <div class="stop-addr">福岡県福岡市博多区博多駅前1-2-23</div>
+          <div class="btn-row">
+            <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=33.592033,130.418367">📍 GPS 導航</a>
+            <a class="btn btn-call" href="tel:+81924510109">📞 +81 92-451-0109</a>
+            <button class="btn btn-taxi" onclick="openTaxiModal('博多東急REIホテル', '福岡県福岡市博多区博多駅前1-2-23', '給司機看')">🚕 司機字卡</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">2️⃣ 大倉 JR 豪斯登堡飯店（Day 4，1晚）</div>
+          <div style="font-size:12.5px; color:var(--muted); margin-bottom:6px;">ホテルオークラ JRハウステンボス</div>
+          <div class="hotel-meta">
+            <div class="meta-box"><span class="meta-label">入住 / 退房</span><span class="meta-val">6/23 15:00 / 6/24 11:00前</span></div>
+            <div class="meta-box"><span class="meta-label">房費 / 現場稅</span><span class="meta-val">¥22,005 / 入湯稅 ¥300</span></div>
+          </div>
+          <div class="stop-desc">
+            • <strong>溫泉琴乃湯</strong>：早上 06:00–09:30、下午 15:00–午夜 24:00。<br />
+            • <strong>餐食時間</strong>：早餐自助餐 06:30–09:30、午餐自助餐 11:30–14:30（房價含早餐券可兌換 1F Camellia 午餐 Buffet）。1F 有全家便利商店。
+          </div>
+          <div class="stop-addr">長崎県佐世保市ハウステンボス町10番</div>
+          <div class="btn-row">
+            <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=33.08955,129.79395">📍 GPS 導航</a>
+            <a class="btn btn-call" href="tel:+81956587111">📞 +81 956-58-7111</a>
+            <button class="btn btn-copy" onclick="copyText('長崎県佐世保市ハウステンボス町10番')">📋 複製地址</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">3️⃣ 西鐵飯店 CROOM 博多祇園（Day 5–6，2晚）</div>
+          <div style="font-size:12.5px; color:var(--muted); margin-bottom:6px;">西鉄ホテルクルーム博多祇園 櫛田神社前</div>
+          <div class="hotel-meta">
+            <div class="meta-box"><span class="meta-label">入住 / 退房</span><span class="meta-val">6/24 15:00 / 6/26 11:00前</span></div>
+            <div class="meta-box"><span class="meta-label">房費 / 現場稅</span><span class="meta-val">¥41,872 / 稅 ¥800</span></div>
+          </div>
+          <div class="stop-desc">
+            • <strong>房型與設施</strong>：雙床房－附榻榻米區－禁菸（不含早）；2F 有免費天然溫泉大浴場。<br />
+            • <strong>交通位置</strong>：地鐵七隈線「櫛田神社前站」4號出口步行 1 分鐘；過馬路即達博多運河城；從 JR 博多站搭計程車約 5 分鐘。
+          </div>
+          <div class="stop-addr">福岡県福岡市博多区祇園町6-30</div>
+          <div class="btn-row">
+            <a class="btn btn-nav" target="_blank" href="https://www.google.com/maps/search/?api=1&query=33.5911,130.412317">📍 GPS 導航</a>
+            <a class="btn btn-call" href="tel:+81922355050">📞 +81 92-235-5050</a>
+            <button class="btn btn-taxi" onclick="openTaxiModal('西鉄ホテルクルーム博多祇園 櫛田神社前', '福岡県福岡市博多区祇園町6-30', '給司機看')">🚕 司機字卡</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 實用工具與清單 ================= -->
+      <section class="tab-panel" id="tab-tools">
+        <div class="card">
+          <div class="card-title">💴 日幣 ↔ 台幣 快速換算</div>
+          <div style="font-size:12px; color:var(--muted); margin-bottom:8px;">
+            匯率設定：1 JPY ≈ <input type="number" id="rateInput" value="0.21" step="0.005" style="width:62px; padding:2px 4px; border:1px solid var(--border); border-radius:6px; text-align:center; font-weight:700;" oninput="calcFromJpy()" /> TWD
+          </div>
+          <div class="calc-grid">
+            <div>
+              <div style="font-size:11px; color:var(--muted); margin-bottom:3px;">日幣 (JPY ¥)</div>
+              <input class="calc-input" type="number" id="jpyInput" placeholder="1000" oninput="calcFromJpy()" />
+            </div>
+            <div style="font-weight:800; color:var(--muted);">⇄</div>
+            <div>
+              <div style="font-size:11px; color:var(--muted); margin-bottom:3px;">台幣 (TWD $)</div>
+              <input class="calc-input" type="number" id="twdInput" placeholder="210" oninput="calcFromTwd()" />
+            </div>
+          </div>
+          <div class="quick-jpy">
+            <button class="quick-chip" onclick="setJpy(500)">¥500</button>
+            <button class="quick-chip" onclick="setJpy(1000)">¥1,000</button>
+            <button class="quick-chip" onclick="setJpy(1500)">¥1,500</button>
+            <button class="quick-chip" onclick="setJpy(2300)">¥2,300</button>
+            <button class="quick-chip" onclick="setJpy(5000)">¥5,000</button>
+            <button class="quick-chip" onclick="setJpy(10000)">¥10,000</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">✅ 行前＆隨身檢查清單（會自動儲存）</div>
+          <div id="checklist"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">🗣️ 旅遊實用日語指讀卡（點擊放大給店員看）</div>
+          <div class="phrase-item" onclick="openTaxiModal('チェックインをお願いします。\n予約番号はこちらです。', '我要辦理入住，這是我的預約號碼。', '飯店櫃台')">
+            <div>
+              <div class="phrase-zh">我要辦理入住（Check-in）</div>
+              <div class="phrase-jp">チェックインをお願いします</div>
+            </div>
+            <span>🔍</span>
+          </div>
+          <div class="phrase-item" onclick="openTaxiModal('チェックアウト後も、荷物を預かってもらえますか？', '退房後可以寄放行李嗎？', '飯店櫃台')">
+            <div>
+              <div class="phrase-zh">退房後可以寄放行李嗎？</div>
+              <div class="phrase-jp">荷物を預かってもらえますか？</div>
+            </div>
+            <span>🔍</span>
+          </div>
+          <div class="phrase-item" onclick="openTaxiModal('タクシーを呼んでいただけますか？\n（福岡空港 国際線まで）', '可以幫我叫計程車嗎？（前往福岡機場國際線）', '飯店櫃台')">
+            <div>
+              <div class="phrase-zh">可以幫我叫計程車去機場嗎？</div>
+              <div class="phrase-jp">タクシーを呼んでいただけますか？</div>
+            </div>
+            <span>🔍</span>
+          </div>
+          <div class="phrase-item" onclick="openTaxiModal('免税（Tax Free）はできますか？', '請問可以辦理退稅（免稅）嗎？', '購物結帳')">
+            <div>
+              <div class="phrase-zh">請問可以退稅嗎？</div>
+              <div class="phrase-jp">免税はできますか？</div>
+            </div>
+            <span>🔍</span>
+          </div>
+          <div class="phrase-item" onclick="openTaxiModal('中国語のメニューはありますか？', '請問有中文菜單嗎？', '餐廳點餐')">
+            <div>
+              <div class="phrase-zh">請問有中文菜單嗎？</div>
+              <div class="phrase-jp">中国語のメニューはありますか？</div>
+            </div>
+            <span>🔍</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">🆘 緊急聯絡資訊</div>
+          <div class="stop-desc" style="margin-bottom:10px;">
+            • 日本報警：<strong>110</strong> ｜ 救護車／火警：<strong>119</strong><br />
+            • 台北駐福岡經濟文化辦事處：<strong>+81-92-734-2810</strong><br />
+            • Booking.com 24小時客服：<strong>02-8793-3062</strong> / <strong>+852-3077-5532</strong>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-call" href="tel:+81927342810">📞 撥打駐福岡辦事處</a>
+            <a class="btn btn-call" href="tel:+85230775532">📞 Booking.com 客服</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-dock">
+      <button class="dock-btn active" data-dock="overview" onclick="switchTab('overview')">
+        <span class="dock-icon">🗺️</span><span>總覽</span>
+      </button>
+      <button class="dock-btn" data-dock="food" onclick="switchTab('food')">
+        <span class="dock-icon">🍽️</span><span>美食</span>
+      </button>
+      <button class="dock-btn" data-dock="hotels" onclick="switchTab('hotels')">
+        <span class="dock-icon">🏨</span><span>住宿</span>
+      </button>
+      <button class="dock-btn" data-dock="tools" onclick="switchTab('tools')">
+        <span class="dock-icon">💴</span><span>換算</span>
+      </button>
+      <button class="dock-btn" onclick="openTaxiModal('西鉄ホテルクルーム博多祇園 櫛田神社前', '福岡県福岡市博多区祇園町6-30', '快速計程車字卡')">
+        <span class="dock-icon">🚕</span><span>司機卡</span>
+      </button>
+    </nav>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModal(event)">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-label" id="modalLabel">給司機看</div>
+      <div class="modal-jp-main" id="modalMain"></div>
+      <div class="modal-sub" id="modalSub"></div>
+      <button class="modal-close" onclick="closeModal()">關閉</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">已複製</div>
+
+  <script>
+    const checklistItems = [
+      { id: 'c1', text: '【2027/05/18–05/20】搶訂 6/21 由布院之森 & 6/23 特急豪斯登堡號指定席' },
+      { id: 'c2', text: '【2027/06/16–20】確認信用卡海外回饋方案（Booking 自動扣款）' },
+      { id: 'c3', text: '準備至少 ¥2,300 日幣現金（繳交三間飯店住宿稅／入湯稅）' },
+      { id: 'c4', text: '護照效期確認（須超過 6 個月）＋ Visit Japan Web (VJW) 填寫截圖' },
+      { id: 'c5', text: '手機漫遊 / eSIM / 行動電源（隨身攜帶勿託運）' },
+      { id: 'c6', text: 'IC 卡（Suica / ICOCA / 實體或 Apple Pay 儲值）' },
+      { id: 'c7', text: '幫女兒帶薄外套（門司港海邊微涼）＋摺疊傘與好走鞋' }
+    ];
+
+    function initChecklist() {
+      const container = document.getElementById('checklist');
+      const saved = JSON.parse(localStorage.getItem('fuk_2027_checks') || '{}');
+      container.innerHTML = checklistItems.map(item => {
+        const isChecked = !!saved[item.id];
+        return `
+          <label class="check-item ${isChecked ? 'checked' : ''}">
+            <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleCheck('${item.id}', this)" />
+            <span>${item.text}</span>
+          </label>
+        `;
+      }).join('');
+    }
+
+    function toggleCheck(id, el) {
+      const saved = JSON.parse(localStorage.getItem('fuk_2027_checks') || '{}');
+      saved[id] = el.checked;
+      localStorage.setItem('fuk_2027_checks', JSON.stringify(saved));
+      el.parentElement.classList.toggle('checked', el.checked);
+    }
+
+    function filterFood(zone, btn) {
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      document.querySelectorAll('.food-group').forEach(g => {
+        g.style.display = (zone === 'all' || g.dataset.zone === zone) ? 'block' : 'none';
+      });
+    }
+
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      const target = document.getElementById('tab-' + tabId);
+      if (target) target.classList.add('active');
+
+      document.querySelectorAll('.nav-pill').forEach(btn => {
+        const active = btn.dataset.tab === tabId;
+        btn.classList.toggle('active', active);
+        if (active) btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      });
+
+      document.querySelectorAll('.dock-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.dock === tabId);
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.nav-pill').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('已複製：' + text));
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('已複製：' + text);
+      }
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2000);
+    }
+
+    function openTaxiModal(jpMain, sub, label) {
+      document.getElementById('modalLabel').textContent = label || '給司機看';
+      document.getElementById('modalMain').innerText = jpMain;
+      document.getElementById('modalSub').innerText = sub || '';
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.remove('open');
+    }
+
+    function calcFromJpy() {
+      const rate = parseFloat(document.getElementById('rateInput').value) || 0.21;
+      const jpy = parseFloat(document.getElementById('jpyInput').value);
+      document.getElementById('twdInput').value = isNaN(jpy) ? '' : Math.round(jpy * rate);
+    }
+
+    function calcFromTwd() {
+      const rate = parseFloat(document.getElementById('rateInput').value) || 0.21;
+      const twd = parseFloat(document.getElementById('twdInput').value);
+      document.getElementById('jpyInput').value = isNaN(twd) ? '' : Math.round(twd / rate);
+    }
+
+    function setJpy(val) {
+      document.getElementById('jpyInput').value = val;
+      calcFromJpy();
+    }
+
+    initChecklist();
+  </script>
+</body>
+</html>
